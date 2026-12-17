@@ -1,0 +1,3 @@
+# Used by the Supabase CLI when deploying the function.
+[functions.api]
+verify_jwt = false # the function checks tokens itself (see server/src/app.ts)
